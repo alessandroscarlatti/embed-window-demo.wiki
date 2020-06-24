@@ -14,3 +14,7 @@ Customer-facing GUIs may require state-of-the-art ux patterns. Developer-facing 
 Perhaps one of the really big blockers in gui patterns is the issue of existance-binding, e.g., lists.
 
 I'm not sure whether or not to use JavaFX. Swing is so ubiquitous, and the ability to use Look and Feel is very nice.
+
+Updating nested state is a big blocker.
+
+Refreshing a view model that already contains bindings is a blocker.
